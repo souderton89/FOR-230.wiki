@@ -4,3 +4,7 @@
 
 ## RID IS THE LAST 4
 <img width="679" height="42" alt="image" src="https://github.com/user-attachments/assets/2d0f125b-2457-4665-bd4f-01a49e20ef70" />
+
+
+## To find the Deleted file size
+<img width="1788" height="287" alt="image" src="https://github.com/user-attachments/assets/fbccea87-06c6-4ddb-afc7-331c38096139" />
